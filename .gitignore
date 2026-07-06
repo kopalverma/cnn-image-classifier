@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.keras
+*.h5
+training_history.png
+.venv/
+venv/
+.DS_Store
